@@ -1,0 +1,24 @@
+cd E:
+cd 自编源码/OwnMalls/github/ois
+
+对于小于100 M的文件，可以直接通过github添加，但一旦超过100M，github会拒绝添加。例如，现在有文件xxx.docx 需要添加。我们需要用到Gihub的大文件管理系统LFS。
+
+首先创建一个本地文件夹，并进入该文件夹，激活一个空的github仓库
+
+git init
+为此到命令行： （同时打开github 桌面应用）
+
+git lfs install
+
+git lfs track xxx.docx
+
+git add . 
+
+git commit -m "test"
+
+# 此时你可继续命令行操作
+
+git push origin main
+
+# 输入账号密码（公开仓库无需）
+或者在命令行完成 commit 命令后，切换到桌面应用界面，选择你的本地github文件夹
